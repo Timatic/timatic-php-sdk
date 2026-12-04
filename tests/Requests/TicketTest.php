@@ -20,11 +20,11 @@ it('calls the ticketsCollection method in the Ticket resource', function () {
                     'type' => 'tickets',
                     'id' => 'mock-id-1',
                     'attributes' => [
-                        'key' => 'String value',
+                        'number' => 'String value',
                         'title' => 'String value',
                         'closedAt' => 'String value',
                         'url' => 'String value',
-                        'customerId' => 42,
+                        'customerId' => 'mock-id-123',
                         'budgetId' => 42,
                     ],
                 ],
@@ -32,11 +32,11 @@ it('calls the ticketsCollection method in the Ticket resource', function () {
                     'type' => 'tickets',
                     'id' => 'mock-id-2',
                     'attributes' => [
-                        'key' => 'String value',
+                        'number' => 'String value',
                         'title' => 'String value',
                         'closedAt' => 'String value',
                         'url' => 'String value',
-                        'customerId' => 42,
+                        'customerId' => 'mock-id-123',
                         'budgetId' => 42,
                     ],
                 ],
@@ -61,11 +61,11 @@ it('calls the ticketsCollection method in the Ticket resource', function () {
     expect($dtoCollection)->toHaveCount(2);
 
     expect($dtoCollection->first())
-        ->key->toBe('String value')
+        ->number->toBe('String value')
         ->title->toBe('String value')
         ->closedAt->toBe('String value')
         ->url->toBe('String value')
-        ->customerId->toBe(42)
+        ->customerId->toBe('mock-id-123')
         ->budgetId->toBe(42);
 });
 
@@ -76,11 +76,11 @@ it('calls the ticketsShow method in the Ticket resource', function () {
                 'type' => 'tickets',
                 'id' => 'mock-id-123',
                 'attributes' => [
-                    'key' => 'String value',
+                    'number' => 'String value',
                     'title' => 'String value',
                     'closedAt' => 'String value',
                     'url' => 'String value',
-                    'customerId' => 42,
+                    'customerId' => 'mock-id-123',
                     'budgetId' => 42,
                 ],
             ],
@@ -99,10 +99,10 @@ it('calls the ticketsShow method in the Ticket resource', function () {
     $dto = $response->dto();
 
     expect($dto)
-        ->key->toBe('String value')
+        ->number->toBe('String value')
         ->title->toBe('String value')
         ->closedAt->toBe('String value')
         ->url->toBe('String value')
-        ->customerId->toBe(42)
+        ->customerId->toBe('mock-id-123')
         ->budgetId->toBe(42);
 });

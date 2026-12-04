@@ -22,12 +22,12 @@ class Ticket extends SpatieData
 
     public function __construct(
         public ?string $id = null,
-        public ?string $key = null,
+        public ?string $number = null,
         public ?string $title = null,
         public ?string $createdAt = null,
         public ?string $closedAt = null,
         public ?string $url = null,
-        public ?int $customerId = null,
+        public ?string $customerId = null,
         public ?int $budgetId = null,
         /** @var Collection<int, Customer>|null */
         #[JsonApiRelationship(Customer::class, RelationType::Many)]

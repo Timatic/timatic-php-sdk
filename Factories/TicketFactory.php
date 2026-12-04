@@ -13,12 +13,12 @@ class TicketFactory extends Factory
     protected function definition(): array
     {
         return [
-            'key' => $this->faker->word(),
+            'number' => $this->faker->word(),
             'title' => $this->faker->sentence(),
             'createdAt' => null,
             'closedAt' => null,
             'url' => $this->faker->word(),
-            'customerId' => null,
+            'customerId' => $this->faker->uuid(),
             'budgetId' => null,
         ];
     }
